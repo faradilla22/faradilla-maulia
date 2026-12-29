@@ -264,6 +264,22 @@ export type Certificate = {
 // `id` is the slug; `tags` is only used as labels on the card.
 export const CERTIFICATES: Certificate[] = [
   {
+    id: "toefl-prediction",
+    title: "Test of English and Academic (TOEFL Test) Prediction",
+    issuer: "Elskill English Course",
+    date: "Dec 2026",
+    link: "https://www.e-ujian.com/cert/46YJ4D.338909",
+    tags: ["English", "Reading", "Listening", "Structure"],
+  },
+  {
+    id: "data-analyst-karirnex",
+    title: "Data Analyst Using Excel, SQL, Python, dan Google Looker Studio",
+    issuer: "KarirNex",
+    date: "Nov 2026",
+    link: "https://karirnex.com/c/tQGqN1h",
+    tags: ["Data Analysis", "SQL", "Python", "Data Visualizatio"],
+  },
+  {
     id: "ef-set-certificate",
     title: "EF SET English Certificate 64/100 (C1 Advanced)",
     issuer: "EF SET",
