@@ -268,7 +268,7 @@ export const CERTIFICATES: Certificate[] = [
     title: "Test of English and Academic (TOEFL Test) Prediction",
     issuer: "Elskill English Course",
     date: "Dec 2026",
-    link: "https://www.e-ujian.com/cert/46YJ4D.338909",
+    link: "https://drive.google.com/file/d/1OzMd3wy7BJKcjvXYo_oo4yBX85DKz-Jv/view?usp=drive_link",
     tags: ["English", "Reading", "Listening", "Structure"],
   },
   {
